@@ -1,0 +1,415 @@
+:root {
+    --cream: rgb(233, 221, 199);
+    --dark-brown: rgb(92, 64, 51);
+    --light-cream: rgb(245, 240, 232);
+    --gold: #d4af37;
+    --deep-brown: rgb(60, 50, 40);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: var(--light-cream);
+    line-height: 1.6;
+}
+
+/* Header Styles */
+.navbar-custom {
+    background: linear-gradient(135deg, var(--cream) 0%, #f0e6d2 100%);
+    box-shadow: 0 2px 20px rgba(92, 64, 51, 0.15);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(92, 64, 51, 0.1);
+    padding: 0.5rem 0;
+    min-height: 80px;
+}
+
+.navbar-brand img {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    font-family: 'Lora', serif;
+    font-weight: 500;
+    color: var(--dark-brown) !important;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 50%;
+    background: var(--gold);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+    transform: translateY(-2px);
+}
+
+/* Button Styles */
+.btn-elegant {
+    background: linear-gradient(45deg, var(--dark-brown), #8b5a3c);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: 600;
+    font-family: 'Lora', serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(92, 64, 51, 0.3);
+    position: relative;
+    overflow: hidden;
+    font-size: 0.85rem;
+}
+
+.btn-elegant::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.btn-elegant:hover::before {
+    left: 100%;
+}
+
+.btn-elegant:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(92, 64, 51, 0.4);
+    background: linear-gradient(45deg, #8b5a3c, var(--dark-brown));
+    color: white;
+}
+
+.btn-outline-elegant {
+    background: transparent;
+    color: var(--dark-brown);
+    border: 2px solid var(--dark-brown);
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    font-family: 'Lora', serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.btn-outline-elegant:hover {
+    background: var(--dark-brown);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(92, 64, 51, 0.3);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(92, 64, 51, 0.3)),
+        url('../assets/bgh.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 2rem;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-logo {
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+    margin-bottom: 2rem;
+    animation: fadeIn 1.5s ease-out;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin-bottom: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+    font-style: italic;
+    opacity: 0.95;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.section-divider {
+    background: linear-gradient(135deg, var(--cream) 0%, var(--light-cream) 100%);
+    padding: 4rem 0;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--dark-brown);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* Story Section */
+.story-section {
+    background: linear-gradient(135deg, var(--deep-brown) 0%, #4a3c2a 100%);
+    color: white;
+    padding: 5rem 0;
+}
+
+.story-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2.5rem;
+    margin: 2rem 0;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.story-image {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    object-fit: cover;
+    height: 350px;
+    width: 100%;
+}
+
+.story-image:hover {
+    transform: scale(1.02);
+}
+
+.story-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--gold);
+}
+
+.story-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    opacity: 0.95;
+}
+
+/* Product Section */
+.product-section {
+    background: linear-gradient(135deg, var(--light-cream) 0%, #f5f0e8 100%);
+    padding: 5rem 0;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(92, 64, 51, 0.1);
+    border: 1px solid rgba(92, 64, 51, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--dark-brown), var(--gold));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover::before {
+    transform: scaleX(1);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(92, 64, 51, 0.2);
+}
+
+.product-image {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--dark-brown);
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.product-description {
+    font-family: 'Cormorant Garamond', serif;
+    color: #666;
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+/* Footer */
+.footer-section {
+    background: linear-gradient(135deg, var(--deep-brown) 0%, #2d1810 100%);
+    color: white;
+    padding: 3rem 0 1rem;
+}
+
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-family: 'Cormorant Garamond', serif;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-link:hover {
+    color: var(--gold);
+    transform: translateX(5px);
+}
+
+.newsletter-form {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.form-control-custom {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-radius: 25px;
+    padding: 12px 20px;
+}
+
+.form-control-custom::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control-custom:focus {
+    border-color: var(--gold);
+    background: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .story-card {
+        padding: 1.5rem;
+        margin: 1rem 0;
+    }
+
+    .story-title {
+        font-size: 1.8rem;
+    }
+
+    .nav-link {
+        padding: 0.5rem 0 !important;
+    }
+}

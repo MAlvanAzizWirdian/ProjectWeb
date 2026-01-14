@@ -1,0 +1,62 @@
+/* File: css/riwayat.css */
+
+/* Hapus CSS body & navbar dari sini agar ikut style global (historyproduct.css) */
+
+.card-riwayat {
+    border: none;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+}
+
+.card-riwayat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.date-badge {
+    background-color: #f0ebe5;
+    color: #6F4E37;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.total-price {
+    color: #6F4E37;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.btn-beli-lagi {
+    border: 1px solid #6F4E37;
+    color: #6F4E37;
+    background: transparent;
+}
+
+.btn-beli-lagi:hover {
+    background-color: #6F4E37;
+    color: white;
+}
+
+.btn-hapus {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    background: transparent;
+}
+
+.btn-hapus:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.img-menu {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+}

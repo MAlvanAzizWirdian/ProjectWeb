@@ -1,0 +1,53 @@
+body {
+    background: #f5f0e8;
+    font-family: 'Lora', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.thank-you-box {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+.thank-you-box img {
+    width: 90px;
+    height: 75px;
+    margin-bottom: 1rem;
+}
+
+.thank-you-box h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #5c4033;
+    margin-bottom: 1rem;
+}
+
+.thank-you-box p {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.thank-you-box a {
+    margin-top: 2rem;
+    display: inline-block;
+    background: linear-gradient(45deg, #5c4033, #8b5a3c);
+    color: white;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.thank-you-box a:hover {
+    background: linear-gradient(45deg, #8b5a3c, #5c4033);
+    transform: translateY(-2px);
+}

@@ -1,0 +1,122 @@
+:root {
+    --cream: rgb(233, 221, 199);
+    --dark-brown: rgb(92, 64, 51);
+    --light-cream: rgb(245, 240, 232);
+    --gold: #d4af37;
+    --deep-brown: rgb(60, 50, 40);
+}
+
+    /* Tambahkan ini agar gambar di tabel rapi dan seragam */
+    .product-img {
+        width: 80px;        /* Lebar fix */
+        height: 80px;       /* Tinggi fix */
+        object-fit: cover;  /* Agar gambar dipotong rapi (tidak gepeng) */
+        border-radius: 8px; /* Sedikit melengkung biar estetik */
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Opsional: Style untuk tombol aksi biar sejajar */
+    .btn-group-sm > .btn {
+        padding: 0.25rem 0.5rem;
+    }
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: var(--light-cream);
+}
+
+.admin-header {
+    background: linear-gradient(135deg, var(--deep-brown) 0%, #4a3c2a 100%);
+    color: white;
+    padding: 2rem 0;
+}
+
+.btn-elegant {
+    background: linear-gradient(45deg, var(--dark-brown), #8b5a3c);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+    font-weight: 600;
+    font-family: 'Lora', serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(92, 64, 51, 0.3);
+    font-size: 0.85rem;
+}
+
+.btn-elegant:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(92, 64, 51, 0.4);
+    background: linear-gradient(45deg, #8b5a3c, var(--dark-brown));
+    color: white;
+}
+
+.btn-outline-elegant {
+    background: transparent;
+    color: var(--dark-brown);
+    border: 2px solid var(--dark-brown);
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 600;
+    font-family: 'Lora', serif;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.btn-outline-elegant:hover {
+    background: var(--dark-brown);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(92, 64, 51, 0.3);
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 1.5rem;
+}
+
+.product-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 5px 20px rgba(92, 64, 51, 0.1);
+    border-radius: 15px;
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--cream) 0%, #f0e6d2 100%);
+    border-bottom: 1px solid rgba(92, 64, 51, 0.1);
+    border-radius: 15px 15px 0 0 !important;
+    -webkit-border-radius: 15px 15px 0 0 !important;
+    -moz-border-radius: 15px 15px 0 0 !important;
+    -ms-border-radius: 15px 15px 0 0 !important;
+    -o-border-radius: 15px 15px 0 0 !important;
+}
+
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+.table th {
+    background: var(--dark-brown);
+    color: white;
+    font-family: 'Lora', serif;
+    font-weight: 600;
+}
+
+.alert {
+    border: none;
+    border-radius: 10px;
+}
